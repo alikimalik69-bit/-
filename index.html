@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Πολυκαρβονικά Φύλλα Θεσσαλονίκη — Ειδικοί σε Πολυκαρβονικό &amp; Plexiglass</title>
+<meta name="description" content="Το εξειδικευμένο κατάστημα στη Θεσσαλονίκη για πολυκαρβονικά φύλλα, plexiglass, πάνελ πολυουρεθάνης και εξαρτήματα. 4.8★ από 64 πελάτες.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #f7f5f0;
+  --ink: #1a1f2e;
+  --amber: #e8b86b;
+  --amber-deep: #c98a3f;
+  --background: var(--cream);
+  --foreground: var(--ink);
+  --card: #ffffff;
+  --muted-foreground: #6b6f7a;
+  --border: #e0ddd6;
+  --secondary: #edebe6;
+  --font-display: "Fraunces", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+}
+
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+.container {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+@media (min-width: 1024px) {
+  .container { padding-left: 2.5rem; padding-right: 2.5rem; }
+}
+
+/* Header */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 50;
+  backdrop-filter: blur(12px);
+  background: rgba(247,245,240,0.7);
+  border-bottom: 1px solid rgba(224,221,214,0.6);
+}
+.header-inner {
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+.logo-dot {
+  width: 0.625rem; height: 0.625rem;
+  border-radius: 50%;
+  background: var(--amber);
+  box-shadow: 0 0 18px 2px rgba(220,160,80,0.55);
+}
+.logo-text {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+}
+.nav-desktop {
+  display: none;
+  align-items: center;
+  gap: 2.25rem;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+@media (min-width: 768px) { .nav-desktop { display: flex; } }
+.nav-desktop a:hover { color: var(--foreground); transition: color 0.2s; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+.btn-primary {
+  background: var(--ink);
+  color: var(--cream);
+}
+.btn-primary:hover { opacity: 0.9; }
+.btn-amber {
+  background: var(--amber);
+  color: var(--ink);
+  gap: 0.75rem;
+  padding: 0.875rem 1.75rem;
+}
+.btn-amber:hover { background: var(--amber-deep); color: var(--cream); }
+.btn-full {
+  width: 100%;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  padding-top: 4rem;
+}
+.hero-image-wrap {
+  position: relative;
+  height: 92vh;
+  min-height: 640px;
+  width: 100%;
+  overflow: hidden;
+}
+.hero-image-wrap img {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transform: scale(1.05);
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(26,31,46,0.3), rgba(26,31,46,0.4), rgba(26,31,46,0.8));
+}
+.hero-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+}
+.hero-text {
+  padding-bottom: 4rem;
+}
+@media (min-width: 1024px) { .hero-text { padding-bottom: 6rem; } }
+.hero-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  color: rgba(247,245,240,0.8);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+}
+.hero-label .line {
+  width: 2.5rem; height: 1px;
+  background: var(--amber);
+}
+.hero h1 {
+  color: var(--cream);
+  font-size: 3rem;
+  line-height: 0.95;
+}
+@media (min-width: 640px) { .hero h1 { font-size: 3.75rem; } }
+@media (min-width: 1024px) { .hero h1 { font-size: 6rem; } }
+.hero h1 .italic { color: var(--amber); font-style: italic; }
+.hero p {
+  margin-top: 2rem;
+  color: rgba(247,245,240,0.85);
+  font-size: 1.125rem;
+  max-width: 36rem;
+  line-height: 1.625;
+}
+.hero-actions {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.hero-actions a.secondary-link {
+  color: rgba(247,245,240,0.9);
+  font-size: 0.875rem;
+}
+.hero-actions a.secondary-link:hover { color: var(--amber); }
+.hero-rating {
+  margin-top: 3.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.stars { color: var(--amber); letter-spacing: 2px; }
+.rating-text { color: rgba(247,245,240,0.8); font-size: 0.875rem; }
+.rating-text strong { color: var(--cream); font-weight: 500; }
+
+/* Stats */
+.stats {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: rgba(237,235,230,0.5);
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+@media (min-width: 768px) { .stats-grid { grid-template-columns: repeat(4, 1fr); } }
+.stat-value {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  line-height: 1;
+}
+@media (min-width: 768px) { .stat-value { font-size: 3rem; } }
+.stat-label {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+/* Section headers */
+.section-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: var(--muted-foreground);
+  margin-bottom: 1rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  line-height: 1.05;
+}
+@media (min-width: 768px) { .section-title { font-size: 3.75rem; } }
+.section-title .italic { font-style: italic; }
+
+/* Products */
+.products { padding: 6rem 0; }
+@media (min-width: 1024px) { .products { padding: 8rem 0; } }
+.products-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+@media (min-width: 1024px) { .products-header { flex-direction: row; align-items: flex-end; } }
+.products-header p {
+  color: var(--muted-foreground);
+  max-width: 28rem;
+}
+.products-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+@media (min-width: 1024px) { .products-grid { grid-template-columns: 1fr 1fr 1fr; } }
+.product-card {
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  padding: 1.75rem;
+  transition: border-color 0.3s;
+}
+.product-card:hover { border-color: var(--amber-deep); }
+.product-card .card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.product-card h3 {
+  font-size: 1.5rem;
+}
+.arrow {
+  color: var(--amber-deep);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.product-card:hover .arrow { opacity: 1; }
+.hairline {
+  height: 1px;
+  margin: 1.25rem 0;
+  background: linear-gradient(90deg, transparent, var(--border) 20%, var(--border) 80%, transparent);
+}
+.product-card p {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  line-height: 1.625;
+}
+
+.featured-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: var(--ink);
+  color: var(--cream);
+  min-height: 480px;
+}
+@media (min-width: 1024px) { .featured-card { grid-row: span 2; grid-column: span 1; } }
+.featured-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+  transition: transform 0.7s;
+}
+.featured-card:hover img { transform: scale(1.05); }
+.featured-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--ink), rgba(26,31,46,0.4), transparent);
+}
+.featured-content {
+  position: relative;
+  height: 100%;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.featured-tag {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--amber);
+  margin-bottom: 0.75rem;
+}
+.featured-content h3 {
+  font-size: 1.875rem;
+}
+@media (min-width: 768px) { .featured-content h3 { font-size: 2.25rem; } }
+.featured-content p {
+  margin-top: 1rem;
+  color: rgba(247,245,240,0.8);
+  font-size: 0.875rem;
+}
+
+/* Applications */
+.applications {
+  padding: 6rem 0;
+  background: var(--ink);
+  color: var(--cream);
+}
+@media (min-width: 1024px) { .applications { padding: 8rem 0; } }
+.applications .section-label { color: var(--amber); }
+.applications-grid {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 4rem;
+}
+@media (min-width: 768px) { .applications-grid { grid-template-columns: repeat(3, 1fr); } }
+.app-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  aspect-ratio: 3/4;
+}
+.app-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s;
+}
+.app-card:hover img { transform: scale(1.05); }
+.app-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(26,31,46,0.95), rgba(26,31,46,0.3), transparent);
+}
+.app-content {
+  position: absolute;
+  inset: 0;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.app-tag {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: var(--amber);
+  margin-bottom: 0.5rem;
+}
+.app-content h3 {
+  font-size: 1.5rem;
+  color: var(--cream);
+}
+@media (min-width: 768px) { .app-content h3 { font-size: 1.875rem; } }
+
+/* About */
+.about { padding: 6rem 0; }
+@media (min-width: 1024px) { .about { padding: 8rem 0; } }
+.about-grid {
+  display: grid;
+  gap: 3rem;
+}
+@media (min-width: 1024px) { .about-grid { grid-template-columns: 5fr 7fr; } }
+.about-grid p { font-size: 1.125rem; line-height: 1.625; color: rgba(26,31,46,0.85); }
+.about-grid strong { color: var(--foreground); }
+.features-grid {
+  display: grid;
+  gap: 1.5rem;
+  padding-top: 0.5rem;
+}
+@media (min-width: 640px) { .features-grid { grid-template-columns: repeat(2, 1fr); } }
+.feature-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--amber-deep);
+}
+.feature-desc {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+/* Reviews */
+.reviews {
+  padding: 6rem 0;
+  background: rgba(237,235,230,0.4);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+@media (min-width: 1024px) { .reviews { padding: 8rem 0; } }
+.reviews-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 3.5rem;
+}
+.reviews-score {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.score-value {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  line-height: 1;
+}
+.reviews-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+@media (min-width: 768px) { .reviews-grid { grid-template-columns: repeat(2, 1fr); } }
+.review-card {
+  border-radius: 1rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 2rem;
+}
+.review-stars { color: var(--amber); font-size: 0.875rem; margin-bottom: 1rem; }
+.review-text {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+.review-author {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.author-avatar {
+  width: 2.25rem; height: 2.25rem;
+  border-radius: 50%;
+  background: rgba(232,184,107,0.25);
+  display: grid;
+  place-items: center;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--amber-deep);
+}
+.author-name { font-size: 0.875rem; font-weight: 500; }
+.author-meta { font-size: 0.75rem; color: var(--muted-foreground); }
+
+/* Contact / CTA */
+.contact { padding: 6rem 0; }
+@media (min-width: 1024px) { .contact { padding: 8rem 0; } }
+.cta-box {
+  position: relative;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--cream);
+  padding: 2.5rem;
+}
+@media (min-width: 768px) { .cta-box { padding: 4rem; } }
+.cta-glow-1 {
+  position: absolute;
+  top: -8rem; right: -8rem;
+  width: 24rem; height: 24rem;
+  border-radius: 50%;
+  background: rgba(232,184,107,0.3);
+  filter: blur(64px);
+}
+.cta-glow-2 {
+  position: absolute;
+  bottom: -8rem; left: -5rem;
+  width: 18rem; height: 18rem;
+  border-radius: 50%;
+  background: rgba(201,138,63,0.3);
+  filter: blur(64px);
+}
+.cta-content {
+  position: relative;
+  display: grid;
+  gap: 3rem;
+}
+@media (min-width: 1024px) { .cta-content { grid-template-columns: 1fr 1fr; } }
+.cta-box p { color: rgba(247,245,240,0.8); max-width: 28rem; }
+.contact-info { space: 1.5rem; }
+.contact-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(247,245,240,0.15);
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.contact-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: rgba(247,245,240,0.6);
+}
+.contact-value {
+  text-align: right;
+  font-size: 0.875rem;
+}
+.contact-value.display {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 2.5rem 0;
+}
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+@media (min-width: 768px) { .footer-inner { flex-direction: row; justify-content: space-between; } }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-dot"></span>
+      <span class="logo-text">Πολυκαρβονικά Φύλλα</span>
+    </a>
+    <nav class="nav-desktop">
+      <a href="#products">Προϊόντα</a>
+      <a href="#applications">Εφαρμογές</a>
+      <a href="#reviews">Κριτικές</a>
+      <a href="#about">Σχετικά</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary">Επικοινωνία</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-image-wrap">
+    <img src="https://id-preview--29caded4-e41c-4ec0-9a79-1e6977d13ddb.lovable.app/__l5e/assets-v1/52b8b0a3-cef2-43f9-a96c-e034602b0879/hero-polycarbonate.jpg" alt="Αρχιτεκτονική κατασκευή με πολυκαρβονικά φύλλα" width="1920" height="1280">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="container hero-text">
+        <div class="max-w-3xl">
+          <div class="hero-label"><span class="line"></span>Θεσσαλονίκη · Ελευθέριο‑Κορδελιό</div>
+          <h1>Το φως,<br><span class="italic">σχεδιασμένο</span><br>σε φύλλα.</h1>
+          <p>Πολυκαρβονικά, plexiglass και πάνελ πολυουρεθάνης για κατασκευές που αναπνέουν. Με την τεχνογνωσία ειδικών και την προσοχή ενός μικρού καταστήματος.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-amber">Δείτε τα προϊόντα <span aria-hidden="true">→</span></a>
+            <a href="#contact" class="secondary-link">Ζητήστε προσφορά</a>
+          </div>
+          <div class="hero-rating">
+            <div class="stars">★★★★★</div>
+            <div class="rating-text"><strong>4.8</strong> από 64 κριτικές στο Google</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div><div class="stat-value">25+</div><div class="stat-label">Χρόνια εμπειρίας</div></div>
+    <div><div class="stat-value">4.8★</div><div class="stat-label">Αξιολόγηση Google</div></div>
+    <div><div class="stat-value">1.000+</div><div class="stat-label">Έργα παράδοσης</div></div>
+    <div><div class="stat-value">48ωρ</div><div class="stat-label">Κοπή &amp; ετοιμασία</div></div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="container">
+    <div class="products-header">
+      <div class="max-w-2xl">
+        <div class="section-label">— Προϊόντα</div>
+        <h2 class="section-title">Υλικά που <span class="italic">μεταμορφώνουν</span> έναν χώρο.</h2>
+      </div>
+      <p>Από το διαφανές κυψελωτό φύλλο μέχρι το μονωτικό πάνελ — επιλεγμένα υλικά, κομμένα στις διαστάσεις σας.</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="featured-card">
+        <img src="https://id-preview--29caded4-e41c-4ec0-9a79-1e6977d13ddb.lovable.app/__l5e/assets-v1/12b110ea-78e8-4699-bfdb-09293e293678/product-sheets.jpg" alt="Φύλλα πολυκαρβονικού σε διάφορες αποχρώσεις" loading="lazy" width="1280" height="960">
+        <div class="featured-overlay"></div>
+        <div class="featured-content">
+          <div class="featured-tag">Πλήρης γκάμα</div>
+          <h3>Διαφάνεια σε κάθε απόχρωση &amp; πάχος.</h3>
+          <p>Διαφανή, οπάλ, μπρονζέ, γαλάζια — και ό,τι άλλο χρειάζεται το έργο σας.</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="card-header">
+          <h3>Συμπαγή Πολυκαρβονικά</h3>
+          <span class="arrow">→</span>
+        </div>
+        <div class="hairline"></div>
+        <p>Διαφανή, αντικραδασμικά φύλλα 2–10mm. Ιδανικά για στέγαστρα και προστατευτικά.</p>
+      </div>
+
+      <div class="product-card">
+        <div class="card-header">
+          <h3>Κυψελωτά Πολυκαρβονικά</h3>
+          <span class="arrow">→</span>
+        </div>
+        <div class="hairline"></div>
+        <p>Ελαφρά, θερμομονωτικά. 4mm έως 25mm σε διάφορες αποχρώσεις.</p>
+      </div>
+
+      <div class="product-card">
+        <div class="card-header">
+          <h3>Plexiglass / PMMA</h3>
+          <span class="arrow">→</span>
+        </div>
+        <div class="hairline"></div>
+        <p>Κρυστάλλινη διαύγεια, κοπή στις διαστάσεις σας. Έγχρωμα, καθρέπτη, ματ.</p>
+      </div>
+
+      <div class="product-card">
+        <div class="card-header">
+          <h3>Πάνελ Πολυουρεθάνης</h3>
+          <span class="arrow">→</span>
+        </div>
+        <div class="hairline"></div>
+        <p>Θερμομονωτικά πάνελ οροφής &amp; τοίχου για επαγγελματικές κατασκευές.</p>
+      </div>
+
+      <div class="product-card">
+        <div class="card-header">
+          <h3>Προφίλ &amp; Εξαρτήματα</h3>
+          <span class="arrow">→</span>
+        </div>
+        <div class="hairline"></div>
+        <p>Αλουμινένια προφίλ, βίδες, ροδέλες, ταινίες σφράγισης — όλα από ένα σημείο.</p>
+      </div>
+
+      <div class="product-card">
+        <div class="card-header">
+          <h3>Κοπές στα μέτρα σας</h3>
+          <span class="arrow">→</span>
+        </div>
+        <div class="hairline"></div>
+        <p>Άμεση κοπή ακριβείας για κάθε έργο, μικρό ή μεγάλο.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLICATIONS -->
+<section class="applications" id="applications">
+  <div class="container">
+    <div class="max-w-3xl" style="margin-bottom: 4rem;">
+      <div class="section-label">— Εφαρμογές</div>
+      <h2 class="section-title" style="color: var(--cream);">Από τη βεράντα του σπιτιού<br><span class="italic" style="color: var(--amber);">μέχρι τη βιομηχανική στέγη.</span></h2>
+    </div>
+
+    <div class="applications-grid">
+      <article class="app-card">
+        <img src="https://id-preview--29caded4-e41c-4ec0-9a79-1e6977d13ddb.lovable.app/__l5e/assets-v1/003db4d0-f194-41e0-9302-81551a4021c2/application-pergola.jpg" alt="Στέγαστρα &amp; Πέργκολες" loading="lazy" width="1280" height="960">
+        <div class="app-overlay"></div>
+        <div class="app-content">
+          <div class="app-tag">Κατοικία</div>
+          <h3>Στέγαστρα &amp; Πέργκολες</h3>
+        </div>
+      </article>
+
+      <article class="app-card">
+        <img src="https://id-preview--29caded4-e41c-4ec0-9a79-1e6977d13ddb.lovable.app/__l5e/assets-v1/a4c065c4-68fc-4c0e-b780-ba7d81c46080/application-industrial.jpg" alt="Βιομηχανικές Στέγες" loading="lazy" width="1280" height="960">
+        <div class="app-overlay"></div>
+        <div class="app-content">
+          <div class="app-tag">Βιομηχανία</div>
+          <h3>Βιομηχανικές Στέγες</h3>
+        </div>
+      </article>
+
+      <article class="app-card">
+        <img src="https://id-preview--29caded4-e41c-4ec0-9a79-1e6977d13ddb.lovable.app/__l5e/assets-v1/29f4b84b-728f-4782-b004-5d9d29ef1b78/application-plexi.jpg" alt="Διαχωριστικά &amp; Προστατευτικά" loading="lazy" width="1280" height="960">
+        <div class="app-overlay"></div>
+        <div class="app-content">
+          <div class="app-tag">Επαγγελματικά</div>
+          <h3>Διαχωριστικά &amp; Προστατευτικά</h3>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div>
+      <div class="section-label">— Ποιοι είμαστε</div>
+      <h2 class="section-title" style="line-height: 1.1;">«Οι πιο ειδικοί στη Θεσσαλονίκη.»</h2>
+      <p style="margin-top: 1rem; font-size: 0.875rem; font-style: italic; color: var(--muted-foreground);">— Γιώργος Παπαδόπουλος, Google Local Guide</p>
+    </div>
+    <div style="space: 1.5rem;">
+      <p>Στο κατάστημά μας στο Ελευθέριο‑Κορδελιό, εδώ και πάνω από δύο δεκαετίες, ασχολούμαστε αποκλειστικά με ένα πράγμα: <strong>διαφανή υλικά κατασκευής</strong>.</p>
+      <p>Δεν πουλάμε απλώς φύλλα. Προτείνουμε λύσεις. Εξηγούμε. Κόβουμε στις διαστάσεις σας. Φροντίζουμε ώστε το έργο σας — μικρό ή μεγάλο — να βγει σωστό από την πρώτη φορά.</p>
+      <div class="hairline"></div>
+      <div class="features-grid">
+        <div>
+          <div class="feature-title">Τεχνογνωσία</div>
+          <p class="feature-desc">Συμβουλευτική σε κάθε βήμα της κατασκευής σας.</p>
+        </div>
+        <div>
+          <div class="feature-title">Άμεση εξυπηρέτηση</div>
+          <p class="feature-desc">Από μικρό plexi μέχρι ολόκληρη στέγη.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="reviews-header">
+      <div>
+        <div class="section-label">— Κριτικές</div>
+        <h2 class="section-title">Αυτά λένε οι πελάτες μας.</h2>
+      </div>
+      <div class="reviews-score">
+        <div class="score-value">4.8</div>
+        <div>
+          <div class="stars">★★★★★</div>
+          <div style="font-size: 0.75rem; color: var(--muted-foreground); margin-top: 0.25rem;">64 κριτικές · Google</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <figure class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <blockquote class="review-text">“Το καλύτερο μαγαζί για πολυκαρβονικό και πάνελ πολυουρεθάνης. Έχει όλα τα εξαρτήματα για κατασκευές με αυτά τα υλικά.”</blockquote>
+        <figcaption class="review-author">
+          <div class="author-avatar">Γ</div>
+          <div>
+            <div class="author-name">Γιώργος Τσιόππου</div>
+            <div class="author-meta">Local Guide · 68 reviews</div>
+          </div>
+        </figcaption>
+      </figure>
+
+      <figure class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <blockquote class="review-text">“Οι πιο ειδικοί στην Θεσσαλονίκη και πολύ εξυπηρετικοί.”</blockquote>
+        <figcaption class="review-author">
+          <div class="author-avatar">Γ</div>
+          <div>
+            <div class="author-name">Γιώργος Παπαδόπουλος</div>
+            <div class="author-meta">Local Guide · 99 reviews</div>
+          </div>
+        </figcaption>
+      </figure>
+
+      <figure class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <blockquote class="review-text">“Φουλ εξυπηρετικά άτομα με τεχνογνωσία, έτοιμα να μοιραστούν την γνώση τους. ΝΑΙ με κλειστά τα μάτια!”</blockquote>
+        <figcaption class="review-author">
+          <div class="author-avatar">Ε</div>
+          <div>
+            <div class="author-name">Ευάγγελος Μισιρλής</div>
+            <div class="author-meta">Local Guide · 18 reviews</div>
+          </div>
+        </figcaption>
+      </figure>
+
+      <figure class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <blockquote class="review-text">“Άψογη εξυπηρέτηση ακόμη και για μικρό PlexiGlass! Ευχαριστούμε τον κ. Σάκη.”</blockquote>
+        <figcaption class="review-author">
+          <div class="author-avatar">Κ</div>
+          <div>
+            <div class="author-name">Κοσμάς Μιχαηλίδης</div>
+            <div class="author-meta">15 reviews</div>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container" style="max-width: 72rem;">
+    <div class="cta-box">
+      <div class="cta-glow-1"></div>
+      <div class="cta-glow-2"></div>
+      <div class="cta-content">
+        <div>
+          <div class="section-label" style="color: var(--amber); margin-bottom: 1.25rem;">— Επικοινωνία</div>
+          <h2 class="section-title" style="color: var(--cream);">Έχετε ένα έργο<br>στο μυαλό σας;</h2>
+          <p style="margin-top: 1.5rem;">Περάστε από το κατάστημα ή καλέστε μας. Θα σας προτείνουμε το σωστό υλικό και θα ετοιμάσουμε τα φύλλα στις διαστάσεις σας.</p>
+        </div>
+        <div class="contact-info">
+          <div class="contact-row">
+            <div class="contact-label">Διεύθυνση</div>
+            <div class="contact-value display">Ελευθέριο‑Κορδελιό<br>Θεσσαλονίκη</div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-label">Ωράριο</div>
+            <div class="contact-value">Δευ–Παρ 08:00–17:00<br>Σάβ 09:00–14:00</div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-label">Google</div>
+            <div class="contact-value" style="color: var(--amber);">★ 4.8 / 5 · 64 κριτικές</div>
+          </div>
+          <a href="#top" class="btn btn-amber btn-full">Ζητήστε προσφορά</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="logo">
+      <span class="logo-dot" style="background: var(--amber);"></span>
+      <span class="logo-text" style="color: var(--foreground);">Πολυκαρβονικά Φύλλα</span>
+    </div>
+    <div>© 2026 Όλα τα δικαιώματα κατοχυρωμένα. · Ελευθέριο‑Κορδελιό</div>
+  </div>
+</footer>
+
+</body>
+</html>
